@@ -1,0 +1,49 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\title{Horizon Travels Website\\Phase 3: Implementation, Testing and Publication}
+\author{Project Team: [Add actual names]}
+\date{December 2026}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{Introduction}
+This report documents Phase 3 of the Horizon Travels website project. The supplied Deliverable 2 website was extended with client-side JavaScript validation, interactive features, a test plan, deployment guidance and user documentation. The website is a static front-end demonstration.
+\chapter{Implementation}
+The website contains Home, About, Packages, Gallery, FAQ and Contact pages. HTML5 provides page structure, CSS3 provides responsive styling, and vanilla JavaScript provides interactions. Code is separated into \texttt{js/main.js} and \texttt{js/contact.js}.
+\section{Form validation}
+The booking enquiry form checks required name, email, destination, travel date and traveller fields. Name length is limited to 2--60 characters, email format is checked, the date cannot be in the past, and traveller count must be a whole number from 1 to 20. The optional message is limited to 500 characters. Clear inline error messages and focus handling identify invalid fields.
+\section{Interactive features}
+The site includes a dark/light theme toggle, an accessible expand/collapse FAQ, a live message character counter and a live booking preview. The theme preference is stored in the visitor's browser local storage.
+\section{Form data handling}
+The form is demonstration-only. A successful submission displays a client-side confirmation and resets the form. No request is sent and no personal information is stored. A real booking service requires a secure backend and server-side validation.
+\chapter{Testing}
+A 21-case test plan covers normal input, invalid email, empty required fields, minimum and maximum boundaries, dates, traveller limits, message length, successful submission and interactive features. The test case matrix is provided in \texttt{docs/test-cases.md}. The assignment also requires execution in two browsers and at a phone-size viewport. Those environment checks remain pending and must be completed by the team; they are not represented as passed in this report. The record template is \texttt{docs/manual-test-record.md}.
+\chapter{7. Deployment and Publication}
+The recommended host is GitHub Pages. Upload the website folder to a GitHub repository, then select Settings, Pages, Deploy from a branch, the \texttt{main} branch and root folder. GitHub Pages provides the final published URL after the build completes. The exact repository and deployed URLs must be inserted after publication.
+\section{How a user reaches the website}
+A URL identifies the website resource. DNS resolves the domain name to an IP address. The browser acts as the client and sends an HTTP request to the hosting server. The server returns an HTTP response containing static website files. The browser renders HTML and CSS and runs JavaScript. GitHub Pages hosts the static files; this project has no custom application server or database.
+\chapter{Security and Privacy}
+HTTPS should be enabled for encrypted transport. The current form does not transmit or store personal information. Client-side validation is for usability and can be bypassed, so a production service must validate again on the server. Production deployment should use access controls, rate limiting, secure configuration, a privacy notice, limited retention and secure deletion. Payment information should be handled by a suitable payment provider rather than stored by this static site.
+\chapter{Conclusion}
+Phase 3 adds client-side validation and interactive behaviour to the existing Horizon Travels website and supplies test, deployment and user documentation. Before final submission, the team must execute the browser and mobile tests, add actual member details, publish the repository and website, record the project video, and insert the resulting links.
+\chapter{References}
+\begin{enumerate}
+\item MDN Web Docs, HTML forms and constraint validation, \url{https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation}.
+\item GitHub Docs, Configuring a publishing source for GitHub Pages, \url{https://docs.github.com/en/pages}.
+\item MDN Web Docs, HTTP overview, \url{https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview}.
+\end{enumerate}
+\appendix
+\chapter{Appendix A: Team Contribution Table}
+Complete \texttt{docs/team-contributions.md} with actual names, IDs and verified work. Do not invent member contributions.
+\chapter{Appendix B: Links and User Guide}
+GitHub repository: [ADD ACTUAL URL]\\
+Published website: [ADD ACTUAL URL]\\
+LinkedIn video: [ADD ACTUAL URL]\\
+The user guide is supplied as \texttt{docs/user-guide.md}.
+\end{document}
